@@ -1,0 +1,1 @@
+In the ten-digit example, the first two PCs still show a lot of overlap among digits. Does this mean PCA is a bad method? What is PCA designed to do, and when would you want a method that uses the labels instead?
