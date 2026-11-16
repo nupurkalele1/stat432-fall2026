@@ -1,0 +1,1 @@
+Why must the smallest eigenvalue of L = D − W always be zero, whether or not the graph is connected?
