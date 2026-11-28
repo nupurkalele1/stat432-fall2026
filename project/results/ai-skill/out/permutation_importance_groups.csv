@@ -1,0 +1,7 @@
+group,auc_drop_mean,auc_drop_sd
+"cumulative_history (prior_n, prior_f, prior_fail_rate, prior_conditional_rate, prior_mean_viol)",0.06231411812297738,0.004432205591426744
+"recent_inspection (prev_fail_rate, prev_mean_viol, days_since_prev, recent_fail_rate)",0.11923418362211798,0.004848632492751748
+all_history (cumulative + recent + has_history),0.16605690044285476,0.004148562938078668
+"location (lat, lon)",-0.002043986427896732,0.002416263031370789
+"calendar (month, dow)",0.00016206198417495488,0.0003766250248869173
+facility_and_risk,0.002669792586054759,0.0008563602158967272
