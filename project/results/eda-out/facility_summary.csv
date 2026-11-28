@@ -1,0 +1,154 @@
+facility,n,failures,failure_rate
+1023 childern's services facility,5,1,0.2
+1023-children's services facility,2,0,0.0
+a-not-for-profit chef training program,3,0,0.0
+adult day service,3,1,0.3333333333333333
+adult daycare,15,1,0.06666666666666667
+adult family care center,1,0,0.0
+after school program,4,1,0.25
+airport lounge,3,0,0.0
+archdiocese,1,0,0.0
+assisted living,13,5,0.38461538461538464
+assisted living senior care,5,1,0.2
+bakery,818,197,0.24083129584352078
+banquet,22,4,0.18181818181818182
+banquet hall,34,7,0.20588235294117646
+banquet hall/catering,3,1,0.3333333333333333
+banquets,4,1,0.25
+bar,2,1,0.5
+brewery,2,1,0.5
+"butcher, deli",2,1,0.5
+cafeteria,7,1,0.14285714285714285
+candy shop,1,0,0.0
+catering,345,61,0.17681159420289855
+catering/banquet,2,0,0.0
+catering/cafe,4,1,0.25
+charter,5,1,0.2
+charter school,58,11,0.1896551724137931
+children's services facility,2336,401,0.1716609589041096
+childrens services facility,8,3,0.375
+church kitchen,8,4,0.5
+coffee and/or drinks,2,1,0.5
+coffee kiosk,2,0,0.0
+coffee roaster,1,0,0.0
+coffee shop,12,7,0.5833333333333334
+commisary,6,1,0.16666666666666666
+commissary,5,1,0.2
+convenience store,4,2,0.5
+convenient store,2,0,0.0
+cooking class,2,0,0.0
+cooking school,19,2,0.10526315789473684
+cps (charter),1,0,0.0
+culinary kitchen,2,0,0.0
+culinary school,3,1,0.3333333333333333
+day care 2-14,4,0,0.0
+daycare,21,6,0.2857142857142857
+daycare (2 - 6 years),400,95,0.2375
+daycare (under 2 years),40,7,0.175
+daycare 2 yrs to 12 yrs,5,2,0.4
+daycare above and under 2 years,975,235,0.24102564102564103
+daycare combo 1586,41,12,0.2926829268292683
+daycare night,3,0,0.0
+dining hall,9,1,0.1111111111111111
+distribution center,1,0,0.0
+donut shop,2,0,0.0
+entertainment venue,2,1,0.5
+event center,5,2,0.4
+event space,5,0,0.0
+food hall,2,0,0.0
+frozen dessert pushcarts,2,0,0.0
+gas station,37,9,0.24324324324324326
+gas station store,1,0,0.0
+gas station/grocery,4,2,0.5
+gas station/mini mart,1,0,0.0
+gas station/restaurant,2,1,0.5
+gas/mini mart,1,0,0.0
+golden diner,203,31,0.15270935960591134
+grocery & restaurant,3,0,0.0
+grocery store,5652,1382,0.24451521585279548
+grocery store/cooking school,4,0,0.0
+grocery store/gas station,24,8,0.3333333333333333
+grocery store/restaurant,2,0,0.0
+grocery(sushi prep),3,0,0.0
+grocery/bakery,5,1,0.2
+grocery/restaurant,6,2,0.3333333333333333
+grocery/taqueria,4,0,0.0
+gym store,3,0,0.0
+herbal life,1,0,0.0
+herbalife,11,4,0.36363636363636365
+high school kitchen,2,1,0.5
+hospital,257,40,0.1556420233463035
+hot dog station,2,0,0.0
+hotel,17,5,0.29411764705882354
+ice cream shop,9,2,0.2222222222222222
+juice bar,1,0,0.0
+liquor,218,70,0.3211009174311927
+liquor store,1,0,0.0
+liquor/grocery,2,1,0.5
+live poultry,8,2,0.25
+live poultry slaughter,3,1,0.3333333333333333
+live poultry slaughter facility,2,1,0.5
+long term care,700,188,0.26857142857142857
+lounge/banquet hall,2,1,0.5
+mobile food,5,1,0.2
+mobile food dispenser,44,4,0.09090909090909091
+mobile food preparer,382,80,0.2094240837696335
+mobile frozen desserts vendor,18,0,0.0
+mobile prepared food vendor,34,3,0.08823529411764706
+mobile push cart,1,0,0.0
+movie theater,4,2,0.5
+music venue,11,5,0.45454545454545453
+navy pier kiosk,8,2,0.25
+newsstand,1,0,0.0
+night club,2,1,0.5
+nursing home,6,2,0.3333333333333333
+nutrition..smoothies/shakes,3,2,0.6666666666666666
+other,8,4,0.5
+outreach culinary kitchen,1,0,0.0
+paleteria,4,1,0.25
+pop-up establishment host-tier ii,16,0,0.0
+pop-up establishment host-tier iii,3,1,0.3333333333333333
+pop-up food establishment user-tier i,1,0,0.0
+pop-up food establishment user-tier ii,5,0,0.0
+popcorn corn,1,0,0.0
+private school,44,10,0.22727272727272727
+public shcool,5,1,0.2
+regulated business,4,0,0.0
+rehab center,6,2,0.3333333333333333
+restaurant,41595,9523,0.22894578675321553
+restaurant/bar,12,4,0.3333333333333333
+restaurant/grocery store,5,2,0.4
+retail,1,0,0.0
+retail food,2,1,0.5
+retail sales,2,1,0.5
+riverwalk,4,0,0.0
+roof top,4,0,0.0
+roof tops,4,0,0.0
+rooftop,11,0,0.0
+rooftops,31,1,0.03225806451612903
+school,4300,1167,0.2713953488372093
+senior day care,7,3,0.42857142857142855
+shared kitchen,115,23,0.2
+shared kitchen supplemental,1,0,0.0
+shared kitchen user (long term),208,10,0.04807692307692308
+shared kitchen user (short term),5,1,0.2
+shelter,11,0,0.0
+special event,49,8,0.16326530612244897
+stadium,15,3,0.2
+store,4,0,0.0
+supportive living,17,6,0.35294117647058826
+sushi counter,2,1,0.5
+tavern,64,16,0.25
+tavern/packaged goods,2,0,0.0
+teaching school,2,0,0.0
+thc infused bakery,5,2,0.4
+theater,6,3,0.5
+theatre,3,2,0.6666666666666666
+university cafeteria,9,4,0.4444444444444444
+unknown,76,19,0.25
+vending commissary,5,2,0.4
+vfw hall,4,2,0.5
+warehouse,3,1,0.3333333333333333
+wholesale,26,7,0.2692307692307692
+wholesale & retail,1,0,0.0
+youth housing,2,0,0.0
