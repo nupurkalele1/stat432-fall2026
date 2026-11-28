@@ -1,0 +1,23 @@
+,dtype,missing_n,missing_pct,unique_n
+Inspection ID,int64,0,0.0,59715
+lic,float64,0,0.0,16767
+date,datetime64[us],0,0.0,949
+fail,int64,0,0.0,2
+split,str,0,0.0,2
+insp_type,str,0,0.0,6
+risk,str,0,0.0,3
+facility,str,0,0.0,153
+month,int64,0,0.0,12
+dow,int64,0,0.0,6
+lat,float64,227,0.3801389935527087,11658
+lon,float64,227,0.3801389935527087,11658
+prior_n,int64,0,0.0,39
+prior_f,int64,0,0.0,21
+prior_fail_rate,float64,6999,11.720673197689022,155
+prior_conditional_rate,float64,6999,11.720673197689022,139
+prior_mean_viol,float64,8101,13.566105668592481,903
+prev_fail_rate,float64,6999,11.720673197689022,3
+prev_mean_viol,float64,14835,24.843004270283846,37
+days_since_prev,float64,6999,11.720673197689022,1663
+recent_fail_rate,float64,6999,11.720673197689022,8
+has_history,int64,0,0.0,2
