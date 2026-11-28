@@ -31,3 +31,5 @@
 !/project/code/*.py
 !/project/data/
 !/project/data/*.csv
+!/project/notebooks/
+!/project/notebooks/*.ipynb
