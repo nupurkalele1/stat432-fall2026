@@ -29,3 +29,5 @@
 !/project/appendix.html
 !/project/code/
 !/project/code/*.py
+!/project/data/
+!/project/data/*.csv
