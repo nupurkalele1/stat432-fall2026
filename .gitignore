@@ -27,3 +27,5 @@
 !/project/final-report.html
 !/project/appendix.pdf
 !/project/appendix.html
+!/project/code/
+!/project/code/*.py
