@@ -33,3 +33,5 @@
 !/project/data/*.csv
 !/project/notebooks/
 !/project/notebooks/*.ipynb
+!/project/results/
+!/project/results/**
