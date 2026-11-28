@@ -1,0 +1,27 @@
+{
+  "created_before_model_execution": true,
+  "mode": "locked_evaluation",
+  "data_file": "food_model_v2.csv",
+  "target": "fail",
+  "timestamp": "date",
+  "entity_id": "lic",
+  "observation_id": "Inspection ID",
+  "periods": {"train": ["2022-03-01", "2024-12-31"], "validation": ["2025-01-01", "2025-12-31"], "test": ["2026-01-01", "2026-12-31"]},
+  "frozen_hyperparameters": {"n_estimators": 300, "min_samples_leaf": 30, "max_features": "sqrt", "random_state": 308, "class_weight": null, "bootstrap": true, "criterion": "gini", "max_depth": null},
+  "tuning": "none (locked mode); no search grid; expanding-window CV skipped",
+  "excluded_columns": ["Inspection ID", "lic", "date", "split", "fail", "insp_type"],
+  "predictors": {
+    "numeric_passthrough_native_NaN": ["month", "dow", "lat", "lon", "prior_n", "prior_f", "prior_fail_rate", "prior_conditional_rate", "prior_mean_viol", "prev_fail_rate", "prev_mean_viol", "days_since_prev", "recent_fail_rate", "has_history"],
+    "ordinal_fit_on_training_only": ["risk"],
+    "onehot_fit_on_training_only_min_frequency_200_unseen_to_infrequent": ["facility"]
+  },
+  "missing_value_policy": "No imputation. Unknown history is left as NaN (not zero) and handled by scikit-learn RandomForest native missing-value support; has_history flag retained.",
+  "threshold_objective": "maximise F1 on validation predictions from train-only model; ties -> larger threshold; predict positive if score >= threshold; threshold frozen then applied to test scores of train+validation refit",
+  "review_budget": {"primary_fraction_of_test_observations": 0.10, "K": "ceil(fraction * n)", "tie_rule": "score descending, then Inspection ID ascending", "supplementary_fractions_descriptive_only": [0.05, 0.20]},
+  "bootstrap": {"unit": "entity (lic) clusters in test", "repetitions": 1000, "seed": 308, "ci": "percentile 95%"},
+  "permutation_importance": {"data": "test", "model": "train+validation refit", "metric": "ROC-AUC drop", "repeats": 20, "seed": 308},
+  "calibration": "10 equal-count score groups (ties broken by Inspection ID order)",
+  "subgroups": {"time": "test calendar quarter", "seen_vs_unseen_entity": "seen = entity has >=1 inspection in train or validation period; unseen = none", "has_history": "has_history flag", "prev_gap": "days_since_prev <30 vs >=30 (reporting-delay proxy)"},
+  "sensitivity_variants_descriptive_only": {"drop_latlon": ["lat", "lon"], "drop_prior_conditional_rate": ["prior_conditional_rate"], "drop_recent_inspection_features": ["prev_fail_rate", "prev_mean_viol", "days_since_prev", "recent_fail_rate"], "static_only_no_history": ["prior_n", "prior_f", "prior_fail_rate", "prior_conditional_rate", "prior_mean_viol", "prev_fail_rate", "prev_mean_viol", "days_since_prev", "recent_fail_rate", "has_history"]},
+  "baselines": ["constant (training prevalence)", "entity historical fail rate prior_fail_rate (no history -> training prevalence)", "training fail rate by risk category"]
+}
