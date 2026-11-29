@@ -1,0 +1,1 @@
+Seed 308; selected K=2 by highest development silhouette on fixed sample of 4000. Median imputation and scaling fit on development only; log1p counts and days. PCA descriptive; K-means uses all six standardized features. Outcomes used only after clustering. Unit: inspection with history, not unique establishment. Repeated licenses and prior test exposure limit inference.
