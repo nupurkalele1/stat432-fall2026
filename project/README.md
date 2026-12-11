@@ -83,8 +83,8 @@ The AI-assisted analysis is documented separately from the primary supervised mo
 | [presentation/](presentation/) | Final project presentation materials |
 | [SKILL.md](SKILL.md) | Reusable AI statistical learning skill |
 | [requirements.txt](requirements.txt) | Python dependencies |
-| final-report.pdf | Final project report — pending |
-| supplementary.pdf | Supplementary report — pending |
+| final-report.pdf | Final project report — Completed |
+| supplementary.pdf | Supplementary report — Completed |
 
 ## 6. Execution Notebooks
 
@@ -126,9 +126,9 @@ Random seed 308 is used for the main modeling experiments.
 - Supervised learning — Completed
 - Unsupervised learning — Completed
 - AI skill analysis — Completed
-- Final presentation — In progress
-- Final report — In progress
-- Supplementary report — In progress
+- Final presentation — Completed
+- Final report — Completed
+- Supplementary report — Completed
 
 ## 10. References
 
